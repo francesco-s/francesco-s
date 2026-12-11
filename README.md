@@ -1,5 +1,4 @@
 # Hi there, I'm Francesco!
-
 🌐 <a href="https://francescosannicola.com" target="_blank">Website</a> · 
 💼 <a href="https://www.linkedin.com/in/francesco-sannicola" target="_blank">LinkedIn</a> · 
 📧 <a href="mailto:francescosannicola1997@gmail.com" target="_blank">Email</a>
